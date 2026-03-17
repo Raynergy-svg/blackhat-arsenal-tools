@@ -15,8 +15,8 @@ Android Tamer project provides various resources for Android mobile application 
 
 
 
- 
-### Code 
+
+### Code
 https://github.com/AndroidTamer/AndroidTamer
 
 ### Main developer
@@ -26,8 +26,8 @@ https://github.com/AndroidTamer/AndroidTamer
 * Chandrapal - https://github.com/Chan9390
 * Rahul Binjve - https://github.com/c0dist
 
-### Social Media 
-* [Official Website](https://androidtamer.com/) 
+### Social Media
+* [Official Website](https://androidtamer.com/)
 * [Twitter](https://twitter.com/AndroidTamer)
 * [Facebook](https://facebook.com/AndroidTamer)
 ----

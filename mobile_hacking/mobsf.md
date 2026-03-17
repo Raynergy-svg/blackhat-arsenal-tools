@@ -14,16 +14,14 @@ Mobile Security Framework (MobSF) is an intelligent, all-in-one open source mobi
 
 [![Arsenal](https://www.toolswatch.org/badges/arsenal/2015.svg)](https://www.toolswatch.org/2015/03/black-hat-asia-2015-arsenal-speaker-list/)
 
- 
-### Code 
+
+### Code
 https://github.com/MobSF/Mobile-Security-Framework-MobSF/
 
 ### Main developer
  Ajin Abraham - OpenSecurity https://github.com/ajinabraham
 
-### Social Media 
+### Social Media
 * [Twitter](https://twitter.com/ajinabraham)
 * [LinkedIn](https://in.linkedin.com/in/ajinabraham)
 * [Website](https://ajinabraham.com/)
-        
-              

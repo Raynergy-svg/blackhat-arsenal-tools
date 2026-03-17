@@ -10,15 +10,15 @@ Hashview is a web front-end to hashcat with many powerful features geared toward
 
 ### Black Hat sessions
 [![Hashview](https://rawgit.com/toolswatch/badges/master/arsenal/2017.svg)](https://www.blackhat.com/us-17/arsenal/schedule/#hashview-8019)
- 
-### Code 
+
+### Code
 https://github.com/hashview/hashview
 
 ### Main developers
  * Hans lakhan - i128 https://github.com/i128
  * Casey Cammilleri - ccammilleri https://github.com/ccammilleri
 
-### Social Media 
+### Social Media
 * [@jarsnah12](https://twitter.com/jarsnah12)
 * [@caseycammilleri](https://twitter.com/CaseyCammilleri)
-* [http://www.hashview.io](https://www.hashview.io/) 
+* [http://www.hashview.io](https://www.hashview.io/)

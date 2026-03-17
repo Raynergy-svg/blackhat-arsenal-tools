@@ -50,4 +50,3 @@ https://github.com/owtf/owtf
 * [Youtube channel](https://www.youtube.com/user/owtfproject)
 * [Slideshare](http://www.slideshare.net/abrahamaranguren/presentations)
 * [Blog](http://blog.7-a.org/search/label/OWTF)
-
